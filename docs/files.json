@@ -1,0 +1,214 @@
+{
+ "bash": [
+  "a-programmable-completion-example"
+ ],
+ "c": [
+  "11",
+  "string/byte/islower"
+ ],
+ "cpp": [
+  "11",
+  "atomic/atomic/fetch_max",
+  "container/array/to_array",
+  "container/unordered_multimap/erase_if",
+  "header/flat_map",
+  "io/basic_stringbuf/str",
+  "language/enum",
+  "locale/moneypunct/positive_sign",
+  "numeric/math/fmax",
+  "ranges/iota_view/iterator",
+  "string/wide/wmemmove",
+  "utility/expected/transform"
+ ],
+ "cmake~3.28": [
+  "command/add_compile_definitions",
+  "module/findpkgconfig"
+ ],
+ "css": [
+  "guides",
+  "reference/mozilla_extensions",
+  "reference/properties/rule-inset-cap"
+ ],
+ "django~4.2": [
+  "howto/auth-remote-user",
+  "ref/models/querysets"
+ ],
+ "docker": [
+  "index"
+ ],
+ "express": [
+  "5x/api/api"
+ ],
+ "fastapi": [
+  "advanced"
+ ],
+ "flask~3.0": [
+  "api"
+ ],
+ "git": [
+  "git",
+  "gitweb"
+ ],
+ "go": [
+  "archive/tar/index",
+  "regexp/index"
+ ],
+ "html": [
+  "guides"
+ ],
+ "http": [
+  "guides"
+ ],
+ "javascript": [
+  "classes",
+  "global_objects/regexp",
+  "operators/nullish_coalescing_assignment"
+ ],
+ "jinja~3.1": [
+  "api"
+ ],
+ "kotlin~2": [
+  "api/kotlin.annotation/annotationretention",
+  "docs/generics",
+  "docs/whatsnew2420"
+ ],
+ "kubernetes": [
+  "concepts/architecture/cgroups/index",
+  "reference/command-line-tools-reference/feature-gates/CSIMigrationvSphere/index",
+  "reference/kubernetes-api/batch/job-v1/index",
+  "reference/kubernetes-api/resource/device-taint-rule-v1/index",
+  "tasks/debug/debug-application/debug-service/index"
+ ],
+ "learn": [
+  "ansible/basics"
+ ],
+ "matplotlib": [
+  "_as_gen/matplotlib.animation.abstractmoviewriter"
+ ],
+ "nextjs": [
+  "app",
+  "architecture/nextjs-compiler"
+ ],
+ "node": [
+  "addons",
+  "process"
+ ],
+ "numpy~2.5": [
+  "index"
+ ],
+ "openjdk~21": [
+  "index",
+  "java.base/java/lang/foreign/linker.option",
+  "java.base/java/lang/reflect/package-summary",
+  "java.base/java/nio/channels/asynchronousfilechannel",
+  "java.base/java/security/cert/x509certselector",
+  "java.base/java/time/dayofweek",
+  "java.base/java/util/concurrent/atomic/atomicinteger",
+  "java.base/java/util/enummap",
+  "java.base/java/util/spliterator.ofint",
+  "java.base/javax/security/auth/package-summary",
+  "java.sql/javax/sql/statementevent"
+ ],
+ "pandas~3": [
+  "index",
+  "reference/api/pandas.series.update"
+ ],
+ "php": [
+  "allowdynamicproperties.construct",
+  "function.curl-init",
+  "function.posix-getsid",
+  "locale.acceptfromhttp"
+ ],
+ "postgresql~16": [
+  "acronyms",
+  "glossary",
+  "sql-createopfamily"
+ ],
+ "pytest": [
+  "example/index"
+ ],
+ "python~3.12": [
+  "about",
+  "genindex-all",
+  "library/calendar",
+  "library/locale",
+  "library/sys",
+  "tutorial/inputoutput"
+ ],
+ "pytorch~2.14": [
+  "generated/torch.abs"
+ ],
+ "react": [
+  "index",
+  "reference/rsc/use-client"
+ ],
+ "redis": [
+  "acl"
+ ],
+ "requests": [
+  "api"
+ ],
+ "ruby~4.0": [
+  "addrinfo",
+  "language/encodings_rdoc",
+  "rubyvm"
+ ],
+ "rust": [
+  "book/appendix-00",
+  "reference/expressions/await-expr",
+  "rust-by-example/generics/bounds/testcase_empty",
+  "std/char/struct.tolowercase",
+  "std/collections/hash_map/struct.drain",
+  "std/convert/trait.asref",
+  "std/fs/struct.file",
+  "std/iter/struct.filter",
+  "std/marker/trait.copy",
+  "std/num/struct.saturating",
+  "std/ops/trait.add",
+  "std/ops/trait.subassign",
+  "std/pin/struct.pin",
+  "std/primitive.i32",
+  "std/primitive.slice",
+  "std/primitive.u64",
+  "std/range/legacy/struct.rangeinclusive",
+  "std/simd/struct.simd",
+  "std/slice/struct.windows",
+  "std/sync/atomic/struct.atomic",
+  "std/vec/struct.drain"
+ ],
+ "scikit_learn": [
+  "common_pitfalls",
+  "modules/generated/sklearn.impute.simpleimputer",
+  "modules/generated/sklearn.tree.extratreeregressor"
+ ],
+ "sqlite": [
+  "34to35",
+  "lang_aggfunc",
+  "lang_select",
+  "sqlanalyze"
+ ],
+ "svg": [
+  "guides"
+ ],
+ "swift": [
+  "api/actor",
+  "documentation/the-swift-programming-language/expressions"
+ ],
+ "tensorflow": [
+  "index",
+  "tf/random/fixed_unigram_candidate_sampler"
+ ],
+ "typescript": [
+  "2/basic-types"
+ ],
+ "dom": [
+  "abortcontroller",
+  "cssscoperule",
+  "filereader/load_event",
+  "htmltableelement/createtfoot",
+  "notification/requestpermission_static",
+  "rtcpeerconnection/createoffer",
+  "svgtextpathelement/method",
+  "webglrenderingcontext/getframebufferattachmentparameter"
+ ]
+}

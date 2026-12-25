@@ -1,0 +1,91 @@
+Official documentation of 41 languages, libraries and tools, for CharanDocs.
+
+Unpack this folder next to the project, then, inside the project:
+
+    bundle exec thor docs:import ../official-docs
+
+These texts belong to their authors, not to CharanDocs. Each has its own licence,
+which is also shown on its pages. Keep these notices when you share them.
+
+Bash 5.2
+    Copyright © 2000, 2001, 2002, 2007, 2008 Free Software Foundation, Inc. Licensed under the GNU Free Documentation License.
+C 2025-02-09 (cppreference.com, archive)
+    © cppreference.com. Licensed under the Creative Commons Attribution-ShareAlike Unported License v3.0.
+CMake 3.28.3
+    © 2000–2026 Kitware, Inc. and Contributors. Licensed under the BSD 3-clause License.
+C++ 2025-02-09 (cppreference.com, archive)
+    © cppreference.com. Licensed under the Creative Commons Attribution-ShareAlike Unported License v3.0.
+CSS Dec 2026
+    © 2005–2026 MDN contributors. Licensed under the Creative Commons Attribution-ShareAlike License v2.5 or later.
+Django 4.2.11
+    © Django Software Foundation and individual contributors. Licensed under the BSD License.
+Docker CLI, Dec 2026 (command line reference only)
+    © 2019 Docker, Inc. Licensed under the Apache License, Version 2.0. Docker and the Docker logo are trademarks or registered trademarks of Docker, Inc. in the United States and/or other countries. Docker, Inc. and other parties may also have trademark rights in other terms used herein.
+DOM Dec 2026
+    © 2005–2026 MDN contributors. Licensed under the Creative Commons Attribution-ShareAlike License v2.5 or later.
+Express 5.x (Dec 2026)
+    © 2017–2026 StrongLoop, IBM, and other expressjs.com contributors. Licensed under the Creative Commons Attribution-ShareAlike License v3.0.
+FastAPI Dec 2026
+    © 2018 Sebastián Ramírez. Licensed under the MIT License.
+Flask 3.0.2
+    © 2010 Pallets. Licensed under the BSD 3-clause License.
+Git 2.43.0
+    © 2005–2026 Linus Torvalds and others. Licensed under the GNU General Public License version 2.
+Go 1.27.5
+    © Google, Inc. Licensed under the Creative Commons Attribution License 3.0.
+HTML Dec 2026
+    © 2005–2026 MDN contributors. Licensed under the Creative Commons Attribution-ShareAlike License v2.5 or later.
+HTTP Dec 2026
+    © 2005–2026 MDN contributors. Licensed under the Creative Commons Attribution-ShareAlike License v2.5 or later.
+JavaScript Dec 2026
+    © 2005–2026 MDN contributors. Licensed under the Creative Commons Attribution-ShareAlike License v2.5 or later.
+Jinja 3.1.2
+    © 2007–2021 Pallets. Licensed under the BSD 3-clause License.
+Kotlin 2.5.0
+    © 2010–2026 JetBrains s.r.o. and Kotlin Programming Language contributors. Licensed under the Apache License, Version 2.0.
+Kubernetes Dec 2026
+    © 2026 The Kubernetes Authors | Documentation Distributed under CC BY 4.0 . Copyright © 2026 The Linux Foundation ®. All rights reserved.
+Matplotlib 3.11.2 (API reference, from the installed library)
+    © 2012–2026 Matplotlib Development Team. All rights reserved. Licensed under the Matplotlib License Agreement.
+Next.js Dec 2026
+    © 2024 Vercel, Inc. Licensed under the MIT License.
+Node.js Dec 2026
+    © Joyent, Inc. and other Node contributors. Licensed under the MIT License. Node.js is a trademark of Joyent, Inc. and is used with its permission. We are not endorsed by or affiliated with Joyent.
+NumPy 2.5.5 (API reference, from the installed library)
+    © 2005–2026 NumPy Developers. Licensed under the 3-clause BSD License.
+OpenJDK 21 (Debian's openjdk-21-doc: java.base, java.sql, java.net.http, java.logging)
+    © 1993, 2025, Oracle and/or its affiliates. All rights reserved. Documentation extracted from Debian's OpenJDK Development Kit package. Licensed under the GNU General Public License, version 2, with the Classpath Exception. Various third party code in OpenJDK is licensed under different licenses (see Debian package). Java and OpenJDK are trademarks or registered trademarks of Oracle and/or its affiliates.
+pandas 3.1.2 (API reference, from the installed library)
+    © 2008–2011, AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team. © 2011–2025, Open source contributors. Licensed under the 3-clause BSD License.
+PHP 8.3
+    © 1997–2026 The PHP Documentation Group. Licensed under the Creative Commons Attribution License v3.0 or later.
+PostgreSQL 16.16
+    © 1996–2026 The PostgreSQL Global Development Group. Licensed under the PostgreSQL License.
+pytest 7.4.4
+    © 2015–2026 Holger Krekel and pytest-dev team. Licensed under the MIT License.
+Python 3.12.9
+    © 2001 Python Software Foundation. Licensed under the PSF License.
+PyTorch 2.14.1 (API reference, from the installed library)
+    © 2026, PyTorch Contributors. PyTorch has a BSD-style license, as found in the LICENSE file.
+React 19 (Dec 2026)
+    © 2013–present Facebook Inc. Licensed under the Creative Commons Attribution 4.0 International Public License.
+Redis 7.2
+    © 2006–2026 Redis Ltd. Licensed under the Creative Commons Attribution-ShareAlike License 4.0.
+Requests 2.31.0
+    © 2011-2026 Kenneth Reitz and other contributors. Licensed under the Apache license.
+Ruby 4.0.10
+    Ruby Core © 1993–2025 Yukihiro Matsumoto. Licensed under the Ruby License. Ruby Standard Library © contributors. Licensed under their own licenses.
+Rust 1.97.1
+    © 2010 The Rust Project Developers. Licensed under the Apache License, Version 2.0 or the MIT license, at your option.
+scikit-learn 1.4.1
+    © 2007–2026 The scikit-learn developers. Licensed under the 3-clause BSD License.
+SQLite 3.45.1
+    SQLite is in the Public Domain.
+SVG Dec 2026
+    © 2005–2026 MDN contributors. Licensed under the Creative Commons Attribution-ShareAlike License v2.5 or later.
+Swift Dec 2026
+    © 2014–2026 Apple Inc. and the Swift project authors. Licensed under the Apache License v2.0 with Runtime Library Exception.
+TensorFlow 2.21.0 (API reference, from the installed library)
+    © 2022 The TensorFlow Authors. All rights reserved. Licensed under the Creative Commons Attribution License 4.0. Code samples licensed under the Apache 2.0 License.
+TypeScript 6.0
+    © 2012-2026 Microsoft. Licensed under the Apache License, Version 2.0.
